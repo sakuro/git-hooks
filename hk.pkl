@@ -1,8 +1,8 @@
-amends "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Config.pkl"
+amends "hk:/Config.pkl"
 
 import "Steps.pkl"
 
-min_hk_version = "2.0.0"
+min_hk_version = "2.15.0"
 
 /// Configuration that dogfoods the 5 custom hook steps on this repo's own commits.
 /// Since hk is registered globally on this machine, any repo with an hk.pkl file gets
