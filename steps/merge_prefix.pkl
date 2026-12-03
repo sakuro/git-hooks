@@ -1,4 +1,4 @@
-import "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Config.pkl"
+import "hk:/Config.pkl"
 
 /// Prefixes merge commit messages with `:inbox_tray: `.
 ///

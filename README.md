@@ -3,6 +3,9 @@
 Pkl files defining [hk](https://hk.jdx.dev/) hooks, reproducing
 [sakuro/dotfiles](https://github.com/sakuro/dotfiles)' retired git hooks.
 
+Requires hk 2.15.0 or later. Import hk's own modules through `hk:/` URIs, as below:
+the steps do the same, and hk treats `package://` copies of them as different types.
+
 ## Steps
 
 | Step             | Hook                | Language | Behavior                                                             |
@@ -14,8 +17,8 @@ Pkl files defining [hk](https://hk.jdx.dev/) hooks, reproducing
 | `go_test`         | `pre-push`          | Go       | Runs `go test ./...` per `go.mod` workspace                          |
 
 ```pkl
-amends "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Config.pkl"
-import "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Builtins.pkl"
+amends "hk:/Config.pkl"
+import "hk:/Builtins.pkl"
 import "package://github.com/sakuro/git-hooks/releases/download/vX.Y.Z/git-hooks@X.Y.Z#/Steps.pkl" as GitHooks
 
 hooks {
